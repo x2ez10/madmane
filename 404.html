@@ -7,37 +7,47 @@
 <link rel="stylesheet" href="/style.css"><script>document.documentElement.classList.add('js')</script></head>
 <body class="inner"><a class="skip" href="#main">Skip to content</a>
 <header><a class="logo" href="/"><img src="/img/wordmark-black.svg" alt="MADMANE" width="132" height="24"></a>
-<nav class="menu" id="menu" onclick="document.documentElement.classList.remove('open');document.querySelector('.mb').setAttribute('aria-expanded',false)"><a href="/#demo">Work</a><a href="/#services">Services</a><a href="/pricing/">Prices</a><a href="/#guides">Guides</a><a href="/#faq">FAQ</a><a class="ph" href="#contact">Let’s talk</a></nav>
-<div class="acts"><a href="/ru/" id="sw" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a><a class="btn sm" href="#contact">Let’s talk</a><button class="mb" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.documentElement.classList.toggle('open'))"><i></i><i></i></button></div></header>
-<main id="main"><section class="all"><h1>404</h1><p class="big">This page does not exist. <span lang="ru">Такой страницы нет.</span></p><p class="row"><a class="btn" href="/">Home</a><a class="btn" href="/ru/" lang="ru">На главную</a></p></section></main><footer id="contact"><h2 class="wr">Write to us</h2><div class="ct"><form id="lead" action="https://formsubmit.co/ceo@madmane.com" method="POST" data-wait="Sending" data-ok="Got it. We will reply soon." data-bad="It did not go through. Write to us at">
+<nav class="menu" id="menu" onclick="document.documentElement.classList.remove('open');document.querySelector('.mb').setAttribute('aria-expanded',false)"><a href="/#demo">Work</a><a href="/#services">Services</a><a href="/pricing/">Prices</a><a href="/#guides">Guides</a><a href="/#faq">FAQ</a><a class="ph" href="#contact">Get a quote</a></nav>
+<div class="acts"><a href="/ru/" id="sw" hreflang="ru" lang="ru" aria-label="Русская версия">RU</a><a class="btn sm" href="#contact"><span class="pc">Get a quote</span><span class="mo">Quote</span></a><button class="mb" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.documentElement.classList.toggle('open'))"><i></i><i></i></button></div></header>
+<main id="main"><section class="all"><h1>404</h1><p class="big">This page does not exist. <span lang="ru">Такой страницы нет.</span></p><p class="row"><a class="btn" href="/">Home</a><a class="btn" href="/ru/" lang="ru">На главную</a></p></section></main><footer id="contact"><h2 class="wr">Write to us</h2><div class="ct"><form class="fm" action="https://formsubmit.co/ceo@madmane.com" method="POST" data-wait="Sending" data-ok="Got it. We will reply soon." data-bad="It did not go through. Write to us at">
 <input type="hidden" name="_subject" value="Заявка с madmane.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="lang" value="en"><input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label><span>Name</span><input name="name" autocomplete="name" maxlength="80" required></label>
 <label><span>Phone or email</span><input name="contact" maxlength="120" required pattern=".*(@.+\..+|([0-9][^0-9]*){7,}).*" title="Enter a phone number or an email"></label>
-<label class="w"><span>Your company, city and what you need</span><textarea name="message" rows="2" maxlength="2000"></textarea></label>
-<div class="go"><button class="btn">Send request</button><p role="status">We only use your contact to reply. <a href="/privacy/">How we handle data</a></p></div></form><div class="ml"><a href="mailto:ceo@madmane.com"><span>Projects</span>ceo@madmane.com</a><a href="mailto:support@madmane.com"><span>Support</span>support@madmane.com</a></div></div><nav class="fl" aria-label="Services"><a href="/hvac-website-design/">HVAC websites</a><a href="/hvac-seo/">HVAC SEO</a><a href="/hvac-ai-chatbot/">AI chat and automation</a><a href="/hvac-crm/">HVAC CRM</a><a href="/hvac-website-support/">Support</a><a href="/pricing/">Prices</a><a href="/guides/">Guides</a></nav><p class="cp"><span>© 2026 MADMANE</span><a href="/privacy/">Privacy</a><a href="/credits/">Credits</a></p></footer><script>(() => {
-  const f = document.querySelector('#lead'), say = f.querySelector('[role=status]'), go = f.querySelector('button'), box = f.elements.message, mail = f.action.split('/').pop()
+<label class="w"><span>Your company, city and what you need</span><textarea name="message" rows="3" maxlength="2000"></textarea></label>
+<div class="go"><button class="btn">Send request</button><p role="status">We only use your contact to reply. <a href="/privacy/">How we handle data</a></p></div></form><div class="ml"><a href="mailto:ceo@madmane.com"><span>Projects</span>ceo@madmane.com</a><a href="mailto:support@madmane.com"><span>Support</span>support@madmane.com</a></div></div><nav class="fl" aria-label="Services"><a href="/hvac-website-design/">HVAC websites</a><a href="/hvac-seo/">HVAC SEO</a><a href="/hvac-ai-chatbot/">AI chat and automation</a><a href="/hvac-crm/">HVAC CRM</a><a href="/hvac-website-support/">Support</a><a href="/pricing/">Prices</a><a href="/guides/">Guides</a></nav><p class="cp"><span>© 2026 MADMANE</span><a href="/privacy/">Privacy</a><a href="/credits/">Credits</a></p></footer><dialog id="ask" aria-labelledby="ask-h"><div><button class="x-btn" type="button" aria-label="Close"></button><h2 id="ask-h">Write to us</h2><form class="fm" action="https://formsubmit.co/ceo@madmane.com" method="POST" data-wait="Sending" data-ok="Got it. We will reply soon." data-bad="It did not go through. Write to us at">
+<input type="hidden" name="_subject" value="Заявка с madmane.com"><input type="hidden" name="_template" value="table"><input type="hidden" name="lang" value="en"><input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label><span>Name</span><input name="name" autocomplete="name" maxlength="80" required></label>
+<label><span>Phone or email</span><input name="contact" maxlength="120" required pattern=".*(@.+\..+|([0-9][^0-9]*){7,}).*" title="Enter a phone number or an email"></label>
+<label class="w"><span>Your company, city and what you need</span><textarea name="message" rows="3" maxlength="2000"></textarea></label>
+<div class="go"><button class="btn">Send request</button><p role="status">We only use your contact to reply. <a href="/privacy/">How we handle data</a></p></div></form><div class="ml"><a href="mailto:ceo@madmane.com"><span>Projects</span>ceo@madmane.com</a><a href="mailto:support@madmane.com"><span>Support</span>support@madmane.com</a></div></div></dialog><script>(() => {
+  const ask = document.querySelector('#ask'), forms = [...document.querySelectorAll('.fm')], main = ask.querySelector('.fm')
   // кнопки услуг и демо-сайтов сами подставляют текст заявки
   let auto = ''
-  const fill = m => { if (box.value === auto) box.value = auto = m }
-  document.querySelectorAll('[data-m]').forEach(a => a.addEventListener('click', () => fill(a.dataset.m)))
+  const fill = m => { const box = main.elements.message; if (box.value === auto) box.value = auto = m }
+  // любая ссылка на заявку открывает форму поверх страницы, без JS ведёт к форме внизу
+  document.querySelectorAll('a[href$="#contact"]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); if (a.dataset.m) fill(a.dataset.m); ask.showModal() }))
+  ask.addEventListener('click', e => { if (e.target === ask || e.target.closest('.x-btn')) ask.close() })
   const m = new URLSearchParams(location.search).get('m')
-  if (m) { fill(m.slice(0, 500)); history.replaceState(null, '', location.pathname + '#contact'); document.querySelector('#contact').scrollIntoView({ behavior: 'instant' }) }
-  f.addEventListener('submit', async e => {
-    e.preventDefault()
-    const d = Object.fromEntries(new FormData(f)), c = d.contact.trim()
-    if (d._honey) return
-    if (/^\S+@\S+\.\S+$/.test(c)) d._replyto = c
-    go.disabled = true; say.textContent = f.dataset.wait
-    try {
-      const r = await fetch(f.action.replace('.co/', '.co/ajax/'), { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(d), signal: AbortSignal.timeout(15000) }), j = await r.json()
-      if (!r.ok || String(j.success) !== 'true') throw j
-      f.classList.add('sent'); say.textContent = f.dataset.ok
-    } catch {
-      const a = document.createElement('a'); a.textContent = mail
-      a.href = `mailto:${mail}?subject=${encodeURIComponent('MADMANE')}&body=${encodeURIComponent([d.name, d.contact, d.message].join('\n'))}`
-      say.replaceChildren(f.dataset.bad + ' ', a); go.disabled = false
-    }
-  })
+  if (m) { fill(m.slice(0, 500)); history.replaceState(null, '', location.pathname); ask.showModal() }
+  for (const f of forms) {
+    const say = f.querySelector('[role=status]'), go = f.querySelector('button'), mail = f.action.split('/').pop()
+    f.addEventListener('submit', async e => {
+      e.preventDefault()
+      const d = Object.fromEntries(new FormData(f)), c = d.contact.trim()
+      if (d._honey) return
+      if (/^\S+@\S+\.\S+$/.test(c)) d._replyto = c
+      go.disabled = true; say.textContent = f.dataset.wait
+      try {
+        const r = await fetch(f.action.replace('.co/', '.co/ajax/'), { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(d), signal: AbortSignal.timeout(15000) }), j = await r.json()
+        if (!r.ok || String(j.success) !== 'true') throw j
+        f.classList.add('sent'); say.textContent = f.dataset.ok
+      } catch {
+        const a = document.createElement('a'); a.textContent = mail
+        a.href = `mailto:${mail}?subject=${encodeURIComponent('MADMANE')}&body=${encodeURIComponent([d.name, d.contact, d.message].filter(Boolean).join('\n'))}`
+        say.replaceChildren(f.dataset.bad + ' ', a); go.disabled = false
+      }
+    })
+  }
   // Escape закрывает меню на телефоне
   addEventListener('keydown', e => { if (e.key === 'Escape' && document.documentElement.classList.contains('open')) { document.querySelector('#menu').click(); document.querySelector('.mb').focus() } })
 })()
