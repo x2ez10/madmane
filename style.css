@@ -121,7 +121,3 @@ html:not(.js) .shot{background:var(--p) center/cover}
 /* цены: спокойно, размером с текст */
 .pr{display:block;margin-top:8px;font-size:18px;font-weight:400;line-height:1.35;letter-spacing:0;color:var(--dim)}.pr b{font-weight:600}
 @media(max-width:860px){.serv dt{font-size:clamp(34px,10vw,60px)}}
-/* главная HVAC-работа крупно */
-.star{position:relative;z-index:2;padding:clamp(40px,6vw,96px) var(--pad) clamp(40px,4vw,64px);background:var(--page);scroll-margin-top:24px}.sv{display:block;overflow:hidden;background:var(--mist)}.sv video{display:block;width:100%;height:auto;max-height:62vh;aspect-ratio:16/10;object-fit:cover;object-position:top}
-.star>div{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12px 40px;align-items:start;margin-top:clamp(18px,2.2vw,36px)}.star h2{font-size:clamp(44px,8vw,136px);line-height:1}.star p{max-width:42ch;font-size:clamp(18px,1.4vw,22px);line-height:1.4}.star .kind,.live .star .kind{display:block;margin-top:8px;font-size:16px}
-@media(max-width:860px){.star>div{grid-template-columns:minmax(0,1fr)}.star .sv{margin-inline:calc(var(--pad)*-1)}}
