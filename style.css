@@ -123,5 +123,3 @@ html:not(.js) .shot{background:var(--p) center/cover}
   .menu{overflow-y:auto}.menu a{padding:7px 16px}.live .note{bottom:56px}.live .cases{bottom:10px}}
 @media(max-height:519px) and (min-aspect-ratio:13/10) and (max-width:860px){.menu a{padding:4px 0;font-size:26px}}
 .cp{display:flex;flex-wrap:wrap;gap:0 28px;align-items:center}.cp a,.go p a{padding:10px 0;text-underline-offset:5px}.one section a{text-underline-offset:4px}
-/* лев рядом с надписью */
-.logo{display:flex;align-items:center;gap:9px;padding:3px 0;margin:-3px 0}.logo .mk{width:45px;flex:none}@media(max-width:350px){.logo .mk{width:38px}}
