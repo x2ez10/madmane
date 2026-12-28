@@ -6,7 +6,7 @@ Services: websites, online booking, CRM, AI chat assistants, monthly support. Co
 
 ## Pages
 
-- [Home](https://madmane.com/): what we do, how it works, demo projects, FAQ
+- [Home](https://madmane.com/): what we do, how it works, our work, FAQ
 - [Industries](https://madmane.com/industries/): websites by trade
 - [HVAC website design](https://madmane.com/hvac-website-design/): Heating and cooling companies: emergency calls, tune-ups, maintenance plans.
 - [Plumbers website design](https://madmane.com/plumber-website-design/): Plumbing companies: emergency calls, water heaters, drains, upfront pricing.
