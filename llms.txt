@@ -1,0 +1,22 @@
+# MADMANE
+
+> Website design for local service businesses in the USA. A local representative brings a free demo of the business's new site first; the business pays only if it wants it, always by official MADMANE invoice.
+
+Services: websites, online booking, CRM, AI chat assistants, monthly support. Contact: ceo@madmane.com
+
+## Pages
+
+- [Home](https://madmane.com/): what we do, how it works, demo projects, FAQ
+- [Industries](https://madmane.com/industries/): websites by trade
+- [HVAC website design](https://madmane.com/hvac-website-design/): Heating and cooling companies: emergency calls, tune-ups, maintenance plans.
+- [Plumbers website design](https://madmane.com/plumber-website-design/): Plumbing companies: emergency calls, water heaters, drains, upfront pricing.
+- [Roofers website design](https://madmane.com/roofing-website-design/): Roofing contractors: project galleries, storm damage, estimates, financing.
+- [Electricians website design](https://madmane.com/electrician-website-design/): Electricians: urgent calls, panel upgrades, EV chargers, generators.
+- [Dentists website design](https://madmane.com/dental-website-design/): Dental practices: appointment requests, insurance info, AI assistant.
+- [Barbershops website design](https://madmane.com/barbershop-website-design/): Barbershops: booking by barber, price menu, gallery, walk-ins.
+- [Hair salons website design](https://madmane.com/hair-salon-website-design/): Hair and beauty salons: booking by stylist, portfolio, service menu.
+- [Auto repair website design](https://madmane.com/auto-repair-website-design/): Auto repair shops: service pages, appointments, warranty, directions.
+- [Landscapers website design](https://madmane.com/landscaping-website-design/): Landscaping and lawn care: galleries, seasonal services, quote forms.
+- [Cleaning companies website design](https://madmane.com/cleaning-business-website-design/): House and commercial cleaning: quotes, booking, recurring plans.
+- [Local SEO checklist](https://madmane.com/guides/local-seo-checklist/): 30 practical steps for local businesses
+- [Become a representative](https://madmane.com/join/): sell websites to local businesses in your city
