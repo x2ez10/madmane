@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Brakwell Plumbing — demo website by MADMANE</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="Demo website for a fictional plumbing company in Austin, TX. Made by MADMANE.">
@@ -182,6 +184,7 @@ footer { background: var(--navy); color: #8fa2b5; padding: 50px 0; font-size: 14
 <footer><div class="wrap foot"><span class="logo">BRAKWELL</span><span>Brakwell Plumbing · Austin, TX · (512) 555-0142</span><span>Fictional business. Demo by <a href="https://madmane.com/" style="color:#fff">MADMANE</a></span></div></footer>
 
 <script>
+if (top !== self) { try { top.location = location.href } catch { document.documentElement.hidden = true } }
 const days = document.getElementById('days'), d = new Date(), wd = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], mo = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
 for (let i = 0; i < 5; i++) { const x = new Date(d); x.setDate(d.getDate() + i); const b = document.createElement('button'); b.className = 'chip'; b.innerHTML = `${i === 0 ? 'Today' : wd[x.getDay()]}<small>${mo[x.getMonth()]} ${x.getDate()}</small>`; if (!i) b.setAttribute('aria-pressed', 'true'); days.append(b) }
 document.querySelectorAll('[data-g]').forEach(g => g.addEventListener('click', e => { const c = e.target.closest('.chip'); if (!c) return; g.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === c)) }))

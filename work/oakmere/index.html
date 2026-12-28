@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Oakmere Barbers — demo website by MADMANE</title>
 <meta name="robots" content="noindex">
 <meta name="description" content="Demo website for a fictional barbershop in Brooklyn, NY. Made by MADMANE.">
@@ -159,6 +161,7 @@ footer { padding: 40px 0 60px; color: var(--mute); font-size: 13px; display: fle
 <div class="wrap"><footer><span>Oakmere Barbers · Brooklyn, NY</span><span>Fictional business. Demo by <a href="https://madmane.com/" style="color:var(--cream)">MADMANE</a></span></footer></div>
 
 <script>
+if (top !== self) { try { top.location = location.href } catch { document.documentElement.hidden = true } }
 const st = { }, stages = [...document.querySelectorAll('.stage')], bars = [...document.querySelectorAll('.stepper i')], back = document.getElementById('back')
 let cur = 0
 const show = n => { cur = n; stages.forEach((s, i) => s.classList.toggle('on', i === n)); bars.forEach((b, i) => b.classList.toggle('on', i <= Math.min(n, 3))); back.hidden = n === 0 || n === 4 }
