@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /work/
 
 Sitemap: https://madmane.com/sitemap.xml

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oakmere Barbers — demo website by MADMANE</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Demo website for a fictional barbershop in Brooklyn, NY. Made by MADMANE.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%2315110d'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle' fill='%23c9a46a' font-family='serif' font-style='italic'%3EO%3C/text%3E%3C/svg%3E">
+<style>
+@font-face { font-family: Fraunces; src: url(fraunces.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+@font-face { font-family: Fraunces; src: url(fraunces-italic.woff2) format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
+@font-face { font-family: Inter; src: url(inter.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --bg: #15110d; --bg2: #1e1914; --brass: #c9a46a; --cream: #efe6d8; --mute: #9b8f80; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--cream); font-family: Inter, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+.demo { background: #000; color: #8a8a8a; font-size: 12px; text-align: center; padding: 8px 12px; }
+.demo a { color: #fff; text-decoration: underline; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 28px; }
+.serif { font-family: Fraunces, Georgia, serif; font-variation-settings: "SOFT" 50, "WONK" 1; }
+header { display: flex; justify-content: space-between; align-items: center; height: 86px; }
+.logo { font-family: Fraunces, serif; font-style: italic; font-size: 28px; font-weight: 500; }
+.logo b { color: var(--brass); font-weight: 500; }
+header nav { display: flex; gap: 30px; font-size: 14px; color: var(--mute); letter-spacing: .04em; }
+header nav a:hover { color: var(--cream); }
+.btn { display: inline-flex; align-items: center; gap: 10px; background: var(--brass); color: var(--bg); font-weight: 600; font-size: 15px; padding: 15px 26px; border-radius: 99px; border: 0; cursor: pointer; font-family: inherit; transition: transform .25s, background .25s; }
+.btn:hover { transform: translateY(-2px); background: #d8b67f; }
+.ghost { background: transparent; color: var(--cream); box-shadow: inset 0 0 0 1px rgba(239,230,216,.3); }
+.ghost:hover { background: rgba(239,230,216,.06); }
+.hero { display: grid; grid-template-columns: 1.5fr 1fr; gap: 40px; align-items: center; padding: 60px 0 100px; }
+.eyebrow { font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--brass); }
+h1 { font-family: Fraunces, serif; font-weight: 400; font-size: clamp(56px, 8.4vw, 128px); line-height: .92; letter-spacing: -.03em; margin-top: 22px; font-variation-settings: "SOFT" 100, "WONK" 1, "opsz" 144; }
+h1 em { color: var(--brass); font-weight: 300; }
+.lead { margin-top: 28px; font-size: 18px; line-height: 1.6; color: var(--mute); max-width: 28em; }
+.ctas { display: flex; gap: 12px; margin-top: 36px; flex-wrap: wrap; }
+.pole { justify-self: center; position: relative; width: 140px; height: 460px; }
+.pole .cap { position: absolute; left: -12px; right: -12px; height: 34px; border-radius: 14px; background: linear-gradient(90deg, #8a6e43, var(--brass) 40%, #f0d6a4 55%, #8a6e43); }
+.pole .cap.t { top: 0; } .pole .cap.b { bottom: 0; }
+.pole .glass { position: absolute; top: 30px; bottom: 30px; left: 0; right: 0; border-radius: 70px; overflow: hidden; background: var(--cream); box-shadow: inset -18px 0 30px rgba(0,0,0,.35), inset 14px 0 24px rgba(255,255,255,.5), 0 30px 80px rgba(0,0,0,.6); }
+.pole .glass::before { content: ""; position: absolute; inset: -200px 0; background: repeating-linear-gradient(-35deg, #8f1d1d 0 26px, var(--cream) 26px 52px, #1f3a66 52px 78px, var(--cream) 78px 104px); animation: spin 3.2s linear infinite; }
+@keyframes spin { to { transform: translateY(127px); } }
+.pole .glass::after { content: ""; position: absolute; inset: 0; border-radius: 70px; background: linear-gradient(90deg, rgba(0,0,0,.25), transparent 30%, rgba(255,255,255,.35) 45%, transparent 60%, rgba(0,0,0,.3)); }
+.line { border: 0; border-top: 1px solid rgba(239,230,216,.12); }
+section { padding: 110px 0; }
+h2 { font-family: Fraunces, serif; font-weight: 400; font-size: clamp(42px, 5.4vw, 76px); line-height: 1; letter-spacing: -.025em; font-variation-settings: "SOFT" 100, "WONK" 1; }
+h2 em { color: var(--brass); }
+.menu { display: grid; grid-template-columns: 1fr 1.2fr; gap: 60px; }
+.items { display: grid; }
+.it { display: grid; grid-template-columns: 1fr auto; gap: 6px 20px; padding: 22px 0; border-bottom: 1px solid rgba(239,230,216,.12); }
+.it h3 { font-family: Fraunces, serif; font-weight: 400; font-size: 28px; }
+.it .p { font-family: Fraunces, serif; font-size: 28px; color: var(--brass); }
+.it p { color: var(--mute); font-size: 14px; grid-column: 1 / -1; }
+.team { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 56px; }
+.m { background: var(--bg2); border-radius: 26px; padding: 30px; border: 1px solid rgba(239,230,216,.06); transition: transform .3s; }
+.m:hover { transform: translateY(-4px); }
+.av { width: 86px; height: 86px; border-radius: 50%; display: grid; place-items: center; font-family: Fraunces, serif; font-style: italic; font-size: 36px; color: var(--bg); }
+.m h3 { font-family: Fraunces, serif; font-weight: 400; font-size: 30px; margin-top: 24px; }
+.m p { color: var(--mute); margin-top: 6px; font-size: 14px; }
+.book { background: var(--cream); color: var(--bg); border-radius: 36px; padding: 60px; display: grid; grid-template-columns: 1fr 1.25fr; gap: 50px; }
+.book h2 em { color: #8a6e43; }
+.book .lead { color: #6b5f50; }
+.stepper { display: flex; gap: 8px; margin-bottom: 22px; }
+.stepper i { flex: 1; height: 4px; border-radius: 4px; background: rgba(21,17,13,.12); transition: background .3s; }
+.stepper i.on { background: var(--bg); }
+.q { font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #8a7a66; margin-bottom: 14px; }
+.opts { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+.o { text-align: left; border: 1px solid rgba(21,17,13,.15); background: #fff8ee; border-radius: 16px; padding: 16px; font: inherit; font-size: 15px; cursor: pointer; color: var(--bg); transition: all .15s; }
+.o small { display: block; color: #8a7a66; margin-top: 4px; font-size: 13px; }
+.o:hover { border-color: var(--bg); }
+.o.sel { background: var(--bg); color: var(--cream); border-color: var(--bg); }
+.o.sel small { color: var(--brass); }
+.slots { grid-template-columns: repeat(auto-fill, minmax(90px, 1fr)); }
+.slots .o { text-align: center; padding: 13px 8px; }
+.o:disabled { opacity: .3; cursor: not-allowed; text-decoration: line-through; }
+.stage { display: none; } .stage.on { display: block; animation: up .4s; }
+@keyframes up { from { opacity: 0; transform: translateY(10px); } }
+.nav2 { display: flex; justify-content: space-between; margin-top: 22px; }
+.back { background: none; border: 0; font: inherit; color: #8a7a66; cursor: pointer; font-size: 14px; }
+.done { text-align: center; padding: 30px 0; }
+.done h3 { font-family: Fraunces, serif; font-weight: 400; font-size: 44px; }
+.done p { color: #6b5f50; margin-top: 10px; }
+.info { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.info h3 { font-size: 13px; letter-spacing: .18em; text-transform: uppercase; color: var(--brass); font-weight: 600; }
+.info p { margin-top: 14px; font-family: Fraunces, serif; font-size: 24px; line-height: 1.35; }
+footer { padding: 40px 0 60px; color: var(--mute); font-size: 13px; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
+@media (max-width: 900px) {
+  header nav { display: none; }
+  .hero, .menu, .book { grid-template-columns: 1fr; }
+  .pole { height: 300px; width: 100px; order: -1; justify-self: start; display: none; }
+  .team, .info { grid-template-columns: 1fr; }
+  .book { padding: 32px 22px; border-radius: 26px; }
+  section { padding: 76px 0; }
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo website by MADMANE. Oakmere Barbers is a fictional business. <a href="https://madmane.com/">Back to madmane.com</a></div>
+<div class="wrap">
+<header>
+  <a class="logo" href="#">Oak<b>mere</b></a>
+  <nav><a href="#menu">Menu</a><a href="#team">Barbers</a><a href="#visit">Visit</a></nav>
+  <a class="btn" href="#book">Book a chair</a>
+</header>
+
+<div class="hero">
+  <div>
+    <p class="eyebrow">Barbershop · Williamsburg, Brooklyn</p>
+    <h1>Sharp cuts, <em>slow</em> mornings.</h1>
+    <p class="lead">Classic cuts, skin fades and hot towel shaves. Pick your barber and your time online in thirty seconds.</p>
+    <div class="ctas"><a class="btn" href="#book">Book online</a><a class="btn ghost" href="#menu">See the menu</a></div>
+  </div>
+  <div class="pole" aria-hidden="true"><div class="cap t"></div><div class="glass"></div><div class="cap b"></div></div>
+</div>
+</div>
+<hr class="line">
+
+<section id="menu"><div class="wrap menu">
+  <div><p class="eyebrow">The menu</p><h2 style="margin-top:18px">Simple prices. <em>No upsell.</em></h2></div>
+  <div class="items">
+    <div class="it"><h3>Classic cut</h3><span class="p">$40</span><p>Scissors and clippers, wash and style. 45 min.</p></div>
+    <div class="it"><h3>Skin fade</h3><span class="p">$45</span><p>Clean fade to the skin, line up included. 45 min.</p></div>
+    <div class="it"><h3>Beard trim</h3><span class="p">$25</span><p>Shape, line and hot towel finish. 20 min.</p></div>
+    <div class="it"><h3>Hot towel shave</h3><span class="p">$45</span><p>Straight razor, two towels, cold finish. 40 min.</p></div>
+    <div class="it"><h3>Cut + beard</h3><span class="p">$60</span><p>The full reset. 60 min.</p></div>
+  </div>
+</div></section>
+
+<section id="team" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Barbers</p><h2 style="margin-top:18px">Three chairs. <em>Three hands</em> you can trust.</h2>
+  <div class="team">
+    <div class="m"><div class="av" style="background:#c9a46a">M</div><h3>Marco</h3><p>Fades and tapers</p></div>
+    <div class="m"><div class="av" style="background:#9fb3a0">J</div><h3>Jules</h3><p>Scissor cuts, longer hair</p></div>
+    <div class="m"><div class="av" style="background:#d9a38f">D</div><h3>Dev</h3><p>Beards and razor shaves</p></div>
+  </div>
+</div></section>
+
+<section id="book" style="padding-top:0"><div class="wrap">
+  <div class="book">
+    <div><p class="eyebrow" style="color:#8a6e43">Online booking</p><h2 style="margin-top:18px">Your chair, <em>your time.</em></h2><p class="lead">Choose a barber, a service and a free slot. You get a reminder the evening before.</p></div>
+    <div>
+      <div class="stepper"><i class="on"></i><i></i><i></i><i></i></div>
+      <div class="stage on" data-s="0"><p class="q">Barber</p><div class="opts" data-k="barber"><button class="o">Marco<small>Fades</small></button><button class="o">Jules<small>Scissor cuts</small></button><button class="o">Dev<small>Beards</small></button><button class="o">Anyone<small>First free</small></button></div></div>
+      <div class="stage" data-s="1"><p class="q">Service</p><div class="opts" data-k="service"><button class="o">Classic cut<small>$40 · 45 min</small></button><button class="o">Skin fade<small>$45 · 45 min</small></button><button class="o">Beard trim<small>$25 · 20 min</small></button><button class="o">Hot towel shave<small>$45 · 40 min</small></button><button class="o">Cut + beard<small>$60 · 60 min</small></button></div></div>
+      <div class="stage" data-s="2"><p class="q">Day</p><div class="opts" data-k="day" id="days"></div></div>
+      <div class="stage" data-s="3"><p class="q">Time</p><div class="opts slots" data-k="time" id="slots"></div></div>
+      <div class="stage" data-s="4"><div class="done"><h3>See you soon.</h3><p id="sum"></p><p style="font-size:13px;margin-top:16px">This is a demo. Nothing was booked.</p><button class="btn" style="margin-top:22px" id="again">Book another</button></div></div>
+      <div class="nav2"><button class="back" id="back" hidden>← Back</button><span></span></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="visit" style="padding-top:0"><div class="wrap info">
+  <div><h3>Where</h3><p>Williamsburg,<br>Brooklyn, NY</p></div>
+  <div><h3>Hours</h3><p>Tue–Fri 9–8<br>Sat–Sun 9–5</p></div>
+  <div><h3>Call</h3><p>(718) 555-0187</p></div>
+</div></section>
+
+<div class="wrap"><footer><span>Oakmere Barbers · Brooklyn, NY</span><span>Fictional business. Demo by <a href="https://madmane.com/" style="color:var(--cream)">MADMANE</a></span></footer></div>
+
+<script>
+const st = { }, stages = [...document.querySelectorAll('.stage')], bars = [...document.querySelectorAll('.stepper i')], back = document.getElementById('back')
+let cur = 0
+const show = n => { cur = n; stages.forEach((s, i) => s.classList.toggle('on', i === n)); bars.forEach((b, i) => b.classList.toggle('on', i <= Math.min(n, 3))); back.hidden = n === 0 || n === 4 }
+const wd = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], mo = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
+const days = document.getElementById('days'), now = new Date()
+for (let i = 0, n = 0; n < 6; i++) { const x = new Date(now); x.setDate(now.getDate() + i); if (x.getDay() === 1) continue; n++; days.insertAdjacentHTML('beforeend', `<button class="o">${i === 0 ? 'Today' : i === 1 ? 'Tomorrow' : wd[x.getDay()]}<small>${mo[x.getMonth()]} ${x.getDate()}</small></button>`) }
+const slots = document.getElementById('slots')
+const fill = () => { slots.innerHTML = ''; const end = st.day && /Sat|Sun/.test(st.day) ? 17 : 20; for (let h = 9; h < end; h++) for (const m of ['00', '30']) { const busy = Math.random() < .35, lbl = `${h > 12 ? h - 12 : h}:${m} ${h >= 12 ? 'pm' : 'am'}`; slots.insertAdjacentHTML('beforeend', `<button class="o" ${busy ? 'disabled' : ''}>${lbl}</button>`) } }
+document.querySelectorAll('.opts').forEach(g => g.addEventListener('click', e => {
+  const o = e.target.closest('.o'); if (!o || o.disabled) return
+  g.querySelectorAll('.o').forEach(x => x.classList.toggle('sel', x === o)); st[g.dataset.k] = o.innerText.split('\n').join(' · ')
+  setTimeout(() => { if (g.dataset.k === 'day') fill(); if (g.dataset.k === 'time') document.getElementById('sum').textContent = `${st.service.split(' · ')[0]} with ${st.barber.split(' · ')[0]}, ${st.day.replace(' · ', ' ')} at ${st.time}`; show(cur + 1) }, 220)
+}))
+back.onclick = () => show(cur - 1)
+document.getElementById('again').onclick = () => { document.querySelectorAll('.o.sel').forEach(x => x.classList.remove('sel')); show(0) }
+</script>
+</body>
+</html>

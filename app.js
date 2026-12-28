@@ -1,1 +1,43 @@
-var i=n=>document.querySelector(n),a=n=>[...document.querySelectorAll(n)],m=document.documentElement,f=matchMedia("(prefers-reduced-motion: reduce)").matches,v=(n,e=0,s=1)=>Math.min(s,Math.max(e,n)),g=i(".hero"),x=i(".say p"),H=a(".say span"),C=i(".work"),Y=i(".how"),I=a(".how li"),w=a(".cases li"),l=i(".stage"),u=i(".tip");i("#sw").addEventListener("click",n=>{let e=a("main section[id]").findLast(s=>s.getBoundingClientRect().top<innerHeight/2);e&&(n.currentTarget.href=n.currentTarget.getAttribute("href").split("#")[0]+"#"+e.id)});var L=0,O=n=>n.bottom>-innerHeight&&n.top<innerHeight*2;function E(){if(f)return;let n=innerHeight,e=x.getBoundingClientRect();if(O(e)){L||=H.filter(c=>c.offsetWidth).length;let s=(n*.86-e.top)/(e.height+n*.28)*(L+3);H.forEach((c,h)=>c.style.opacity=(.13+.87*v((s-h)/3)).toFixed(2))}}addEventListener("scroll",E,{passive:!0});addEventListener("resize",()=>{L=0,E()});E();if(matchMedia("(hover:none)").matches){let n=new IntersectionObserver(e=>e.forEach(s=>s.target.classList.toggle("on",s.isIntersecting)),{rootMargin:"-49% 0px -50%"});a(".serv dl>div").forEach(e=>n.observe(e))}var W=(n,e)=>{let s=n.querySelector("video");e&&!f?s.play().catch(()=>{}):s.pause()},M=()=>{a("video").forEach(e=>e.poster=e.dataset.poster);let n=new IntersectionObserver(e=>e.forEach(s=>W(s.target,s.isIntersecting)),{threshold:.5});w.forEach(e=>n.observe(e))};async function $(){let n;try{CSS.supports("font","-apple-system-body")||await Promise.all(["600 20px Inter","700 20px Inter"].map(o=>document.fonts.load(o,"Ab\u042F\u044B")));let{createScene:t}=await import("./js/scene-MK4PKHKM.js");n=t(i("#gl"),{reduced:f,head:"/img/head",labels:[0,1,2,3,4].map(o=>a(".serv dt")[o].dataset.l),thumbs:["hvac","emal","glush","zerno"].flatMap(o=>[1,0,2,3].map(r=>`/thumbs/${o}-${r}.webp`))})}catch(t){return console.warn(t),m.classList.add("nogl"),M()}let e=n.S,s=!f;if(e.steps=I.length,s?m.classList.add("live"):M(),s&&location.hash&&i(location.hash)?.scrollIntoView({behavior:"instant"}),addEventListener("pointermove",t=>{t.pointerType==="mouse"&&(e.mx=t.clientX/innerWidth*2-1,e.my=t.clientY/e.ch*2-1,e.hover=!0)},{passive:!0}),m.addEventListener("pointerleave",()=>e.hover=!1),e.touch=matchMedia("(hover:none)").matches,e.touch)for(let t of["touchstart","touchmove"])addEventListener(t,o=>{let r=o.touches[0];e.mx=r.clientX/innerWidth*2-1,e.my=r.clientY/e.ch*2-1},{passive:!0});g.addEventListener("pointerenter",()=>e.overHero=!0),g.addEventListener("pointerleave",()=>e.overHero=!1),g.addEventListener("click",t=>{if(t.target.closest("a"))return;let o=n.pickPanel(t.clientX/innerWidth*2-1,1-t.clientY/e.ch*2);o!==null&&(o<0?i("#services").scrollIntoView():open(h(o),"_blank","noopener"))}),n.onpanel=t=>{g.classList.toggle("aim",t!==null),u.classList.toggle("on",t!==null&&t>=0)};let c=0,h=t=>w[t].querySelector("h3 a").href;n.onhover=t=>{l.classList.toggle("aim",t>=0),u.classList.toggle("on",t>=0),w.forEach((o,r)=>o.classList.toggle("now",r===t))},addEventListener("pointermove",t=>u.style.transform=`translate(${Math.min(t.clientX+18,innerWidth-u.offsetWidth-12)}px,${t.clientY+18}px)`),l.addEventListener("pointerenter",()=>e.over=!0),l.addEventListener("pointerleave",()=>e.over=!1),l.addEventListener("click",t=>{if(t.target.closest("a"))return;let o=n.pick(t.clientX/innerWidth*2-1,1-t.clientY/e.ch*2);o>=0&&open(h(o),"_blank","noopener")}),n.onstep=t=>{t!==c&&(c=t,I.forEach((o,r)=>o.classList.toggle("now",r===t)))};let y=(t,o,r,d)=>Math.abs(o-t)>d?o:t+(o-t)*(1-Math.exp(-6.5*r));n.onframe=t=>{let o=innerHeight,r=scrollY;e.hero=r/e.ch,e.heroOn=r<o*1.15;let d=n.VH/e.ch,b=C.getBoundingClientRect(),k=-b.top/o;e.workOn=s&&k>-.8&&b.bottom>0,e.workOn&&(e.work=y(e.work,v((k+.75)/3.5),t,.6),e.workY=-l.getBoundingClientRect().top*d);let p=Y.getBoundingClientRect();e.planOn=s&&p.top<o&&p.bottom>0,e.planOn&&(e.plan=y(e.plan,v(-p.top/o/.95,0,e.steps-1),t,1.6),e.planIn=v(1.1-p.top/o),e.planY=-i(".scene").getBoundingClientRect().top*d)},n.start(),window.__gl=n;let S=window.requestIdleCallback||(t=>setTimeout(t,600));setTimeout(()=>S(n.prepare),2200)}$();
+// меню, появление блоков, форма заявки (formsubmit.co -> ceo@madmane.com)
+(() => {
+  const root = document.documentElement
+  root.classList.remove('no-js')
+
+  const btn = document.querySelector('.menu-btn')
+  btn.addEventListener('click', () => btn.setAttribute('aria-expanded', root.classList.toggle('open')))
+  document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => root.classList.remove('open')))
+  addEventListener('keydown', e => { if (e.key === 'Escape') root.classList.remove('open') })
+  addEventListener('click', e => { if (!e.target.closest('.nav, .menu-btn')) root.classList.remove('open') })
+
+  const onScroll = () => root.classList.toggle('scrolled', scrollY > 30)
+  addEventListener('scroll', onScroll, { passive: true }); onScroll()
+
+  // первый экран появляется сразу, остальное по прокрутке
+  requestAnimationFrame(() => document.querySelectorAll('.hero, .legal').forEach(el => el.classList.add('in')))
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target) } }), { rootMargin: '0px 0px -10% 0px' })
+  document.querySelectorAll('.sec:not(.legal) .rise, .sec.rise').forEach(el => io.observe(el))
+
+  document.querySelectorAll('.qa').forEach(d => d.addEventListener('toggle', () => { if (d.open) document.querySelectorAll('.qa[open]').forEach(o => o !== d && (o.open = false)) }))
+
+  const f = document.querySelector('.form')
+  if (!f) return
+  const say = f.querySelector('[role=status]'), go = f.querySelector('button')
+  f.addEventListener('submit', async e => {
+    e.preventDefault()
+    const d = Object.fromEntries(new FormData(f)), c = (d.contact || '').trim()
+    if (d._honey) return
+    if (/^\S+@\S+\.\S+$/.test(c)) d._replyto = c
+    go.disabled = true; say.textContent = f.dataset.wait
+    try {
+      const r = await fetch(f.action.replace('.co/', '.co/ajax/'), { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(d), signal: AbortSignal.timeout(15000) })
+      const j = await r.json()
+      if (!r.ok || String(j.success) !== 'true') throw j
+      f.classList.add('sent'); say.textContent = f.dataset.ok
+    } catch {
+      const mail = f.action.split('/').pop(), a = document.createElement('a')
+      a.textContent = mail
+      a.href = `mailto:${mail}?subject=MADMANE&body=${encodeURIComponent([d.name, d.contact, d.message].filter(Boolean).join('\n'))}`
+      say.replaceChildren(f.dataset.bad + ' ', a); go.disabled = false
+    }
+  })
+})()

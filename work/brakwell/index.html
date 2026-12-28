@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brakwell Plumbing — demo website by MADMANE</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Demo website for a fictional plumbing company in Austin, TX. Made by MADMANE.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b1b2b'/%3E%3Cpath d='M16 6c4 6 7 9.5 7 13a7 7 0 0 1-14 0c0-3.5 3-7 7-13z' fill='%23ffd23f'/%3E%3C/svg%3E">
+<style>
+@font-face { font-family: Archivo; src: url(archivo.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
+:root { --navy: #0b1b2b; --navy2: #12283d; --y: #ffd23f; --ink: #0b1b2b; --mute: #5b6b7b; --bg: #f3f1ec; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Archivo, system-ui, sans-serif; color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+.demo { background: #000; color: #bbb; font-size: 12px; text-align: center; padding: 8px 12px; }
+.demo a { color: #fff; text-decoration: underline; }
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+header { background: var(--navy); color: #fff; }
+.nav { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+.logo { display: flex; align-items: center; gap: 10px; font-weight: 850; letter-spacing: .06em; font-size: 20px; }
+.logo svg { width: 30px; height: 30px; }
+.nav nav { display: flex; gap: 28px; font-size: 15px; color: #b9c6d3; }
+.nav nav a:hover { color: #fff; }
+.call { display: flex; align-items: center; gap: 10px; background: var(--y); color: var(--navy); font-weight: 800; padding: 12px 18px; border-radius: 12px; font-size: 15px; }
+.hero { background: var(--navy); color: #fff; padding: 70px 0 110px; position: relative; overflow: hidden; }
+.hero::after { content: ""; position: absolute; right: -180px; top: -120px; width: 620px; height: 620px; border-radius: 50%; background: radial-gradient(circle, rgba(255,210,63,.22), transparent 65%); }
+.hgrid { display: grid; grid-template-columns: 1.3fr 1fr; gap: 50px; align-items: center; position: relative; z-index: 1; }
+.badge { display: inline-flex; align-items: center; gap: 10px; border: 1px solid rgba(255,255,255,.18); padding: 8px 14px; border-radius: 99px; font-size: 13px; color: #cfd9e3; }
+.dot { width: 8px; height: 8px; border-radius: 50%; background: #3ddc84; box-shadow: 0 0 0 0 rgba(61,220,132,.7); animation: pulse 1.8s infinite; }
+@keyframes pulse { 70% { box-shadow: 0 0 0 10px rgba(61,220,132,0); } 100% { box-shadow: 0 0 0 0 rgba(61,220,132,0); } }
+h1 { font-size: clamp(46px, 6.6vw, 92px); line-height: .95; font-weight: 850; letter-spacing: -.035em; margin-top: 26px; }
+h1 span { color: var(--y); }
+.lead { margin-top: 24px; font-size: 19px; line-height: 1.5; color: #b9c6d3; max-width: 30em; }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
+.b { display: inline-flex; align-items: center; gap: 10px; font-weight: 800; padding: 18px 26px; border-radius: 14px; font-size: 16px; border: 0; cursor: pointer; font-family: inherit; transition: transform .2s; }
+.b:hover { transform: translateY(-2px); }
+.b-y { background: var(--y); color: var(--navy); }
+.b-o { background: transparent; color: #fff; box-shadow: inset 0 0 0 1.5px rgba(255,255,255,.35); }
+.card { background: var(--navy2); border: 1px solid rgba(255,255,255,.08); border-radius: 24px; padding: 28px; }
+.card h3 { font-size: 14px; font-weight: 600; color: #8fa2b5; text-transform: uppercase; letter-spacing: .1em; }
+.eta { font-size: 64px; font-weight: 850; letter-spacing: -.04em; margin-top: 10px; }
+.eta small { font-size: 20px; color: #8fa2b5; font-weight: 600; letter-spacing: 0; }
+.bar { height: 8px; background: rgba(255,255,255,.08); border-radius: 9px; margin: 18px 0 22px; overflow: hidden; }
+.bar i { display: block; height: 100%; width: 0; background: var(--y); border-radius: 9px; animation: fill 2.4s .4s cubic-bezier(.2,.8,.2,1) forwards; }
+@keyframes fill { to { width: 72%; } }
+.row { display: flex; justify-content: space-between; padding: 12px 0; border-top: 1px solid rgba(255,255,255,.08); font-size: 15px; color: #cfd9e3; }
+.row b { color: #fff; }
+.strip { background: var(--y); color: var(--navy); font-weight: 800; overflow: hidden; white-space: nowrap; }
+.strip div { display: inline-block; padding: 16px 0; animation: run 30s linear infinite; font-size: 15px; letter-spacing: .04em; }
+.strip span { margin: 0 26px; }
+@keyframes run { to { transform: translateX(-50%); } }
+section.s { padding: 100px 0; }
+.k { font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #b08a00; }
+h2 { font-size: clamp(36px, 4.6vw, 60px); font-weight: 850; letter-spacing: -.03em; line-height: 1; margin-top: 14px; max-width: 14em; }
+.svc { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 50px; }
+.sv { background: #fff; border-radius: 22px; padding: 28px; transition: transform .3s, box-shadow .3s; }
+.sv:hover { transform: translateY(-4px); box-shadow: 0 24px 50px rgba(11,27,43,.1); }
+.ic { width: 52px; height: 52px; border-radius: 14px; background: var(--navy); display: grid; place-items: center; }
+.ic svg { width: 26px; height: 26px; stroke: var(--y); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sv h3 { font-size: 22px; font-weight: 800; margin-top: 22px; letter-spacing: -.01em; }
+.sv p { color: var(--mute); margin-top: 8px; line-height: 1.5; font-size: 15px; }
+.price { background: var(--navy); color: #fff; border-radius: 32px; padding: 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+.price h2 { color: #fff; }
+.price p { color: #b9c6d3; font-size: 17px; line-height: 1.6; }
+.steps { display: grid; gap: 12px; }
+.st { display: flex; gap: 18px; align-items: center; background: var(--navy2); border-radius: 18px; padding: 20px 22px; }
+.st b { flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--y); color: var(--navy); display: grid; place-items: center; font-weight: 850; }
+.area { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 36px; }
+.area span { background: #fff; border-radius: 99px; padding: 12px 20px; font-weight: 600; font-size: 15px; }
+.book { display: grid; grid-template-columns: 1fr 1.1fr; gap: 50px; align-items: start; }
+.panel { background: #fff; border-radius: 28px; padding: 30px; box-shadow: 0 30px 80px rgba(11,27,43,.08); }
+.lbl { font-size: 13px; font-weight: 700; color: var(--mute); margin: 18px 0 10px; text-transform: uppercase; letter-spacing: .08em; }
+.lbl:first-child { margin-top: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1.5px solid #dfe3e8; background: #fff; border-radius: 12px; padding: 11px 14px; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; color: var(--ink); transition: all .15s; }
+.chip:hover { border-color: var(--navy); }
+.chip[aria-pressed=true] { background: var(--navy); color: #fff; border-color: var(--navy); }
+.days .chip { text-align: center; min-width: 74px; }
+.days .chip small { display: block; font-size: 11px; font-weight: 600; opacity: .7; }
+.in { width: 100%; border: 1.5px solid #dfe3e8; border-radius: 12px; padding: 14px; font: inherit; font-size: 16px; margin-top: 8px; }
+.in:focus { outline: 0; border-color: var(--navy); }
+.panel .b { width: 100%; justify-content: center; margin-top: 18px; }
+.ok { display: none; text-align: center; padding: 40px 10px; }
+.ok svg { width: 64px; height: 64px; }
+.ok h3 { font-size: 28px; font-weight: 850; margin-top: 16px; }
+.ok p { color: var(--mute); margin-top: 8px; line-height: 1.5; }
+.sent .form { display: none; } .sent .ok { display: block; }
+footer { background: var(--navy); color: #8fa2b5; padding: 50px 0; font-size: 14px; }
+.foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 20px; align-items: center; }
+.foot .logo { color: #fff; }
+@media (max-width: 900px) {
+  .nav nav { display: none; }
+  .hgrid, .price, .book { grid-template-columns: 1fr; }
+  .svc { grid-template-columns: 1fr 1fr; }
+  .price { padding: 36px 24px; }
+}
+@media (max-width: 560px) {
+  .svc { grid-template-columns: 1fr; }
+  .call span { display: none; }
+  .hero { padding: 44px 0 70px; }
+  section.s { padding: 70px 0; }
+  .lead { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+<div class="demo">Demo website by MADMANE. Brakwell Plumbing is a fictional business. <a href="https://madmane.com/">Back to madmane.com</a></div>
+<header><div class="wrap nav">
+  <a class="logo" href="#"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8" fill="#ffd23f"/><path d="M16 6c4 6 7 9.5 7 13a7 7 0 0 1-14 0c0-3.5 3-7 7-13z" fill="#0b1b2b"/></svg>BRAKWELL</a>
+  <nav><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#area">Service area</a><a href="#book">Book</a></nav>
+  <a class="call" href="#book"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg><span>(512) 555-0142</span></a>
+</div></header>
+
+<section class="hero"><div class="wrap hgrid">
+  <div>
+    <span class="badge"><i class="dot"></i>Plumbers on call in Austin right now</span>
+    <h1>Leak at 2&nbsp;a.m.? <span>We're already on the way.</span></h1>
+    <p class="lead">Licensed plumbers for homes across Austin. Clear price before we start, clean work, no surprises on the bill.</p>
+    <div class="ctas"><a class="b b-y" href="#book">Book a visit</a><a class="b b-o" href="#services">See services</a></div>
+  </div>
+  <div class="card">
+    <h3>Next available plumber</h3>
+    <div class="eta">45<small> min</small></div>
+    <div class="bar"><i></i></div>
+    <div class="row"><span>Open</span><b>24/7, holidays too</b></div>
+    <div class="row"><span>Call-out fee</span><b>Shown before we come</b></div>
+    <div class="row"><span>Warranty</span><b>1 year on labor</b></div>
+  </div>
+</div></section>
+
+<div class="strip"><div><span>LEAK REPAIR</span><span>WATER HEATERS</span><span>DRAIN CLEANING</span><span>REPIPING</span><span>GAS LINES</span><span>FIXTURES</span><span>24/7 EMERGENCY</span><span>LEAK REPAIR</span><span>WATER HEATERS</span><span>DRAIN CLEANING</span><span>REPIPING</span><span>GAS LINES</span><span>FIXTURES</span><span>24/7 EMERGENCY</span></div></div>
+
+<section class="s" id="services"><div class="wrap">
+  <p class="k">Services</p>
+  <h2>Whatever is dripping, clogged or cold, we fix it.</h2>
+  <div class="svc">
+    <div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M12 3c3 4.5 5 7 5 9.5a5 5 0 0 1-10 0C7 10 9 7.5 12 3z"/></svg></div><h3>Leak repair</h3><p>Pipes, faucets, toilets and slab leaks found and fixed fast.</p></div>
+    <div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="3"/><path d="M10 15c0-1.5 2-2 2-4 1 1 2 2 2 4a2 2 0 0 1-4 0z"/></svg></div><h3>Water heaters</h3><p>Repair and same-day replacement, tank and tankless.</p></div>
+    <div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M4 7h16M7 7v4a5 5 0 0 0 10 0V7M12 16v5"/></svg></div><h3>Drain cleaning</h3><p>Kitchen, bath and main lines cleared with camera checks.</p></div>
+    <div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M3 8h8v8h10M11 8V4M21 16v4"/></svg></div><h3>Repiping</h3><p>Old pipes replaced with PEX or copper, walls patched after.</p></div>
+    <div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/><circle cx="12" cy="12" r="9"/></svg></div><h3>Fixtures</h3><p>Sinks, showers, disposals and toilets installed properly.</p></div>
+    <div class="sv"><div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div><h3>24/7 emergency</h3><p>Burst pipe at night or on a holiday. Call, we come.</p></div>
+  </div>
+</div></section>
+
+<section class="s" id="pricing" style="padding-top:0"><div class="wrap">
+  <div class="price">
+    <div><p class="k" style="color:var(--y)">Upfront pricing</p><h2>You see the price before we touch a pipe.</h2></div>
+    <div class="steps">
+      <div class="st"><b>1</b><span>Tell us what's wrong online or by phone.</span></div>
+      <div class="st"><b>2</b><span>A plumber checks it and gives you a fixed price.</span></div>
+      <div class="st"><b>3</b><span>You say yes, we fix it. The price does not change.</span></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="s" id="area" style="padding-top:0"><div class="wrap">
+  <p class="k">Service area</p>
+  <h2>Austin and the towns around it.</h2>
+  <div class="area"><span>Austin</span><span>Round Rock</span><span>Cedar Park</span><span>Pflugerville</span><span>Georgetown</span><span>Leander</span><span>Bee Cave</span><span>Lakeway</span></div>
+</div></section>
+
+<section class="s" id="book" style="padding-top:0"><div class="wrap book">
+  <div><p class="k">Online booking</p><h2>Pick a time. Skip the phone call.</h2><p class="lead" style="color:var(--mute)">Choose the problem and a time that works for you. We confirm by text within minutes.</p></div>
+  <div class="panel" id="panel">
+    <div class="form">
+      <p class="lbl">What's the problem?</p>
+      <div class="chips" data-g="p"><button class="chip" aria-pressed="true">Leak</button><button class="chip">Clogged drain</button><button class="chip">No hot water</button><button class="chip">Toilet</button><button class="chip">Something else</button></div>
+      <p class="lbl">Day</p>
+      <div class="chips days" data-g="d" id="days"></div>
+      <p class="lbl">Time</p>
+      <div class="chips" data-g="t"><button class="chip" aria-pressed="true">8–10 am</button><button class="chip">10–12</button><button class="chip">12–2 pm</button><button class="chip">2–4 pm</button><button class="chip">4–6 pm</button></div>
+      <p class="lbl">Your phone</p>
+      <input class="in" type="tel" placeholder="(512) 000-0000">
+      <button class="b b-y" id="go">Book visit</button>
+    </div>
+    <div class="ok"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" fill="#ffd23f"/><path d="M20 33l8 8 16-17" fill="none" stroke="#0b1b2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>You're booked</h3><p id="sum"></p><p style="margin-top:14px;font-size:13px">This is a demo. Nothing was sent.</p></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap foot"><span class="logo">BRAKWELL</span><span>Brakwell Plumbing · Austin, TX · (512) 555-0142</span><span>Fictional business. Demo by <a href="https://madmane.com/" style="color:#fff">MADMANE</a></span></div></footer>
+
+<script>
+const days = document.getElementById('days'), d = new Date(), wd = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'], mo = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']
+for (let i = 0; i < 5; i++) { const x = new Date(d); x.setDate(d.getDate() + i); const b = document.createElement('button'); b.className = 'chip'; b.innerHTML = `${i === 0 ? 'Today' : wd[x.getDay()]}<small>${mo[x.getMonth()]} ${x.getDate()}</small>`; if (!i) b.setAttribute('aria-pressed', 'true'); days.append(b) }
+document.querySelectorAll('[data-g]').forEach(g => g.addEventListener('click', e => { const c = e.target.closest('.chip'); if (!c) return; g.querySelectorAll('.chip').forEach(x => x.setAttribute('aria-pressed', x === c)) }))
+document.getElementById('go').onclick = () => { const v = k => document.querySelector(`[data-g=${k}] [aria-pressed=true]`).innerText.replace('\n', ' '); document.getElementById('sum').textContent = `${v('p')} · ${v('d')} · ${v('t')}`; document.getElementById('panel').classList.add('sent') }
+</script>
+</body>
+</html>
