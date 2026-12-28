@@ -209,7 +209,7 @@ h2 { font-size: clamp(40px, 5.6vw, 80px); line-height: 1.02; max-width: 11em; }
 
 footer { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 22px 26px 14px; color: #6b6b6b; font-size: 13px; }
 footer .logo { color: #e8e8e8; font-size: 18px; }
-footer nav { display: flex; gap: 20px; }
+footer nav { display: flex; flex-wrap: wrap; gap: 10px 20px; }
 footer a:hover { color: #fff; }
 
 /* motion */
