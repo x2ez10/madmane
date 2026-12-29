@@ -8,6 +8,9 @@ Services: websites, online booking, CRM, AI chat assistants, monthly support. Co
 
 - [Home](https://madmane.com/): what we do, how it works, our work, FAQ
 - [Industries](https://madmane.com/industries/): websites by trade
+- [NOCTRA case](https://madmane.com/cases/noctra/): Fine dining · New York, NY
+- [NORTHAIR case](https://madmane.com/cases/northair/): HVAC · Austin, TX
+- [ESTORA case](https://madmane.com/cases/estora/): Luxury real estate · Miami, FL
 - [HVAC website design](https://madmane.com/hvac-website-design/): Heating and cooling companies: emergency calls, tune-ups, maintenance plans.
 - [Plumbers website design](https://madmane.com/plumber-website-design/): Plumbing companies: emergency calls, water heaters, drains, upfront pricing.
 - [Roofers website design](https://madmane.com/roofing-website-design/): Roofing contractors: project galleries, storm damage, estimates, financing.
@@ -18,5 +21,7 @@ Services: websites, online booking, CRM, AI chat assistants, monthly support. Co
 - [Auto repair website design](https://madmane.com/auto-repair-website-design/): Auto repair shops: service pages, appointments, warranty, directions.
 - [Landscapers website design](https://madmane.com/landscaping-website-design/): Landscaping and lawn care: galleries, seasonal services, quote forms.
 - [Cleaning companies website design](https://madmane.com/cleaning-business-website-design/): House and commercial cleaning: quotes, booking, recurring plans.
+- [Restaurants website design](https://madmane.com/restaurant-website-design/): Restaurants and cafes: reservations, menus, private events, gift cards.
+- [Real estate website design](https://madmane.com/real-estate-website-design/): Agents and brokerages: listings, map search, tours, seller leads.
 - [Local SEO checklist](https://madmane.com/guides/local-seo-checklist/): 30 practical steps for local businesses
 - [Become a representative](https://madmane.com/join/): sell websites to local businesses in your city
